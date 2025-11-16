@@ -1,0 +1,174 @@
+{
+  "hero": {
+    "title": "Sleep Like a Baby in 7 Nights",
+    "subtitle": "No medications. No boring audios. No changing your entire routine.",
+    "description": {
+      "part1": "A simple method that teaches your brain to",
+      "highlight": "automatically shut down",
+      "part2": "and enter deep sleep — even if you suffer from anxiety and phone use before bed."
+    }
+  },
+  "painPoints": {
+    "title": "Do you relate to this?",
+    "subtitle": "If you said \"yes\" to any of these situations... you're in the right place.",
+    "pains": [
+      "You toss and turn in bed, staring at the ceiling… and nothing happens",
+      "Your mind won't stop. Thoughts come one after another",
+      "You grab your phone \"just to check\" and wake up even more",
+      "Sleep late, wake up tired, go through the day on autopilot",
+      "You've tried everything: teas, apps, guided meditation... but nothing works",
+      "You know you're damaging your health, but don't know what to do"
+    ],
+    "conclusion": "And you know what's worst?",
+    "problem": "You think the problem is you."
+  },
+  "cta": {
+    "button": "Start Now",
+    "guarantee": "Immediate access after payment",
+    "secure": "100% safe and protected",
+    "warrantyBadge": "7-day guarantee"
+  },
+  "problemExplanation": {
+    "title": "It's not your fault.",
+    "p1": "The problem is that your brain forgot how to sleep.",
+    "p2": "It spent so much time connected, anxious, stimulated... that now it simply doesn't know how to switch off by itself.",
+    "p3": "It's like the 'sleep' button got stuck.",
+    "highlight1": "And the more you try to force it... the worse it gets.",
+    "p4": "Because you're fighting against your own brain.",
+    "p5": "But what if, instead of fighting it...",
+    "highlight2": "You simply reprogrammed it to switch off on autopilot?"
+  },
+  "bigIdea": {
+    "title": "We present: Sleep on Autopilot Method™",
+    "subtitle": "The only system that reprograms your brain to sleep naturally",
+    "features": [
+      { "title": "Reprogram", "description": "Your brain learns a new pattern: when it's time to sleep, it simply switches off" },
+      { "title": "Automatic", "description": "No effort. No struggle. You just lie down... and fall asleep" },
+      { "title": "Natural", "description": "No pills, no dependency, no side effects" }
+    ],
+    "analogy": {
+      "title": "It's like teaching your brain to ride a bicycle.",
+      "subtitle": "At first you need support. Later? It happens on its own."
+    }
+  },
+  "benefits": {
+    "title": "What you'll achieve:",
+    "subtitle": "Real results in up to 7 nights",
+    "items": [
+      { "title": "Fall asleep fast", "description": "Instead of staying awake for 1–2 hours... you doze off in minutes" },
+      { "title": "Deep, restorative sleep", "description": "Not just sleeping. Waking up feeling truly rested" },
+      { "title": "Wake up with real energy", "description": "No more feeling tired even after 8 hours of sleep" },
+      { "title": "Eliminate pre-sleep anxiety", "description": "That nervous thought of 'what if I can't sleep?' disappears" },
+      { "title": "Improve mood, focus and health", "description": "Sleeping well changes everything: your mood, productivity, even your appearance" }
+    ],
+    "callout": {
+      "title": "Imagine waking up tomorrow thinking:",
+      "highlight": "\"Wow, I slept well for the first time in months\""
+    }
+  },
+  "product": {
+    "title": "What's included in the Sleep on Autopilot Method™",
+    "subtitle": "Everything you need to reprogram your sleep",
+    "modules": [
+      { "icon": "headphones", "title": "Neuro-sleep Audios", "description": "Specific sounds that slow brain waves and naturally induce sleep" },
+      { "icon": "calendar", "title": "7-Day Protocol", "description": "A daily step-by-step that reprograms your brain. Each day has a simple mission" },
+      { "icon": "brain", "title": "'Cut the Thought' Technique", "description": "The trick you use when anxious thoughts start to appear" },
+      { "icon": "map", "title": "Anti-anxiety Routine Map", "description": "Small changes that make your brain understand it's time to slow down" }
+    ],
+    "callout": {
+      "title": "All digital. Immediate access.",
+      "subtitle": "Start today from your phone or computer"
+    }
+  },
+  "bonuses": {
+    "title": "You also get these bonuses:",
+    "subtitle": "At no extra cost. Just for securing today.",
+    "items": [
+      { "icon": "headphones", "title": "Audio 'Fall Back Asleep in 2 Minutes'", "description": "Woke up in the middle of the night? Use this emergency audio and fall back asleep quickly", "value": "$9" },
+      { "icon": "users", "title": "Exclusive Community (30 days)", "description": "Telegram group with others doing the method. Shared experiences, support and motivation", "value": "$12" }
+    ],
+    "valueLabel": "Value:",
+    "itemPrefix": "Bonus #{{index}}:",
+    "totalPrefix": "Total in bonuses:",
+    "totalValue": "USD 114"
+  },
+  "testimonials": {
+    "title": "Who is already sleeping better:",
+    "subtitle": "Real people. Real results.",
+    "items": [
+      { "name": "Marina S.", "age": "23 years", "text": "I cried the first time I fell asleep quickly. It may sound exaggerated, but it was YEARS suffering. Now I simply lie down and sleep. My life changed.", "days": "5 days" },
+      { "name": "Lucas P.", "age": "21 years", "text": "I thought it would be another one of those boring courses. But no. It's simple, direct, and IT WORKS. I'm sleeping better than when I was 10.", "days": "7 days" },
+      { "name": "Julia M.", "age": "17 years", "text": "My mom says I'm a different person. I used to have anxiety every night before bed. Now I just relax and doze off. Incredible.", "days": "4 days" },
+      { "name": "Beatriz L.", "age": "26 years", "text": "I'd tried meditation, natural remedies, everything. Nothing worked. This method is different because it attacks the CAUSE. My brain really learned to switch off.", "days": "6 days" }
+    ],
+    "daysPrefix": "Result in",
+    "disclaimer": "*Results may vary from person to person"
+  },
+  "guarantee": {
+    "title": "Unconditional 7-Day Guarantee",
+    "headline": "Sleep better in 7 nights or pay nothing",
+    "lines": [
+      "You have 7 full days to test the method.",
+      "If for any reason you don't sleep better...",
+      "Just send an email and you get 100% of your money back.",
+      "No questions. No bureaucracy. No hassle."
+    ],
+    "bottomLine": "The risk is all ours. You only have to gain.",
+    "footer": "Why do we offer this? Because we know it works."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Clear your last doubts",
+    "items": [
+      { "question": "Does this really work? Isn't it just placebo?", "answer": "The method is based on neuroscience and behavioral reprogramming. It's not placebo — it's teaching your brain to create a new sleep pattern. Thousands have tested it and it worked." },
+      { "question": "How long does it take to see results?", "answer": "Most people feel a difference within the first 3–5 nights. In 7 days, the new pattern is already being created. But everyone is unique." },
+      { "question": "What if I have strong anxiety?", "answer": "The method was made specifically for those with anxiety. The 'Cut the Thought' technique is tailored to control racing thoughts." },
+      { "question": "Do I need radical routine changes?", "answer": "No. Simple, practical adjustments that fit your life. No becoming vegan or waking up at 5am." },
+      { "question": "Is it safe? Won't it make me dependent on anything?", "answer": "100% safe and natural. Zero medication, zero dependency. You're re-teaching your brain to do something it already knew: sleep." },
+      { "question": "How does the guarantee work?", "answer": "You have 7 days to test. If you don't sleep better, just request a refund by email. Simple as that." },
+      { "question": "How long do I have access to the content?", "answer": "Lifetime access. You can return and review whenever you want." },
+      { "question": "Does it work for night workers or irregular routines?", "answer": "Yes! The method adapts to your routine. The important thing is creating the brain 'switch-off' pattern, regardless of time." }
+    ]
+  },
+  "ctaSection": {
+    "title": "Your Decision Now:",
+    "stay": {
+      "title": "Continue as You Are",
+      "items": [
+        "Sleepless nights",
+        "Constant fatigue",
+        "Anxiety every night",
+        "Hurting your health",
+        "Losing your quality of life"
+      ]
+    },
+    "start": {
+      "title": "Start Today",
+      "items": [
+        "Sleep faster and deeper",
+        "Wake up energized",
+        "Eliminate anxiety",
+        "Improve your health",
+        "Transform your life"
+      ]
+    },
+    "pricing": {
+      "de": "From",
+      "original": "$7.10 USD",
+      "todayOnly": "Today only:",
+      "current": "$4.97 USD",
+      "singlePayment": "One-time payment",
+      "urgency": "Only 15 spots at this price",
+      "priceBackSoon": "Price returns to $7.10 soon"
+    },
+    "closing": "This might be the last night you stay awake for no reason."
+  },
+  "footer": {
+    "copyright": "© 2025 Sleep on Autopilot Method™ - All rights reserved",
+    "disclaimer": "This product does not replace professional medical guidance"
+  },
+  "notFound": {
+    "message": "Oops! Page not found",
+    "link": "Return to Home"
+  }
+}

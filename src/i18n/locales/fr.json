@@ -1,0 +1,174 @@
+{
+  "hero": {
+    "title": "Dormez Comme un Bébé en 7 Nuits",
+    "subtitle": "Sans médicaments. Sans audios ennuyeux. Sans changer toute votre routine.",
+    "description": {
+      "part1": "Une méthode simple qui apprend à votre cerveau à",
+      "highlight": "s'éteindre automatiquement",
+      "part2": "et entrer dans un état de sommeil profond — même si vous souffrez d'anxiété et utilisez votre téléphone avant de dormir."
+    }
+  },
+  "painPoints": {
+    "title": "Vous vous identifiez à cela?",
+    "subtitle": "Si vous avez répondu \"oui\" à l'une de ces situations... vous êtes au bon endroit.",
+    "pains": [
+      "Vous vous retournez dans votre lit, fixant le plafond… et rien ne se passe",
+      "Votre esprit ne s'arrête pas. Les pensées viennent les unes après les autres",
+      "Vous prenez votre téléphone \"juste pour vérifier\" et vous réveillez encore plus",
+      "Vous dormez tard, vous réveillez fatigué, passez la journée en pilote automatique",
+      "Vous avez tout essayé: tisanes, applications, méditation guidée... mais rien ne fonctionne",
+      "Vous savez que vous nuisez à votre santé, mais ne savez pas quoi faire"
+    ],
+    "conclusion": "Et vous savez ce qui est pire?",
+    "problem": "Vous pensez que le problème c'est vous."
+  },
+  "cta": {
+    "button": "Commencer Maintenant",
+    "guarantee": "Accès immédiat après le paiement",
+    "secure": "100% sécurisé et protégé",
+    "warrantyBadge": "Garantie de 7 jours"
+  },
+  "problemExplanation": {
+    "title": "Ce n'est pas de votre faute.",
+    "p1": "Le problème, c'est que votre cerveau a oublié comment dormir.",
+    "p2": "Il a passé tellement de temps connecté, anxieux, stimulé... qu'il ne sait plus s'éteindre tout seul.",
+    "p3": "C'est comme si le bouton 'dormir' était bloqué.",
+    "highlight1": "Et plus vous essayez de forcer... pire c'est.",
+    "p4": "Parce que vous vous battez contre votre propre cerveau.",
+    "p5": "Mais et si, au lieu de lutter contre lui...",
+    "highlight2": "Vous le reprogrammiez simplement pour s'éteindre en pilote automatique ?"
+  },
+  "bigIdea": {
+    "title": "Nous présentons : Méthode Sommeil en Pilote Automatique™",
+    "subtitle": "Le seul système qui reprogramme votre cerveau pour dormir naturellement",
+    "features": [
+      { "title": "Reprogramme", "description": "Votre cerveau apprend un nouveau schéma : quand il est l'heure de dormir, il s'éteint simplement" },
+      { "title": "Automatique", "description": "Sans effort. Sans lutte. Vous vous allongez... et vous vous endormez" },
+      { "title": "Naturel", "description": "Sans médicaments, sans dépendance, sans effets secondaires" }
+    ],
+    "analogy": {
+      "title": "C'est comme apprendre à votre cerveau à faire du vélo.",
+      "subtitle": "Au début, vous avez besoin d'aide. Ensuite ? Ça vient tout seul."
+    }
+  },
+  "benefits": {
+    "title": "Ce que vous allez obtenir :",
+    "subtitle": "Des résultats réels en jusqu'à 7 nuits",
+    "items": [
+      { "title": "S'endormir rapidement", "description": "Au lieu de rester éveillé 1–2 heures... vous vous endormez en quelques minutes" },
+      { "title": "Sommeil profond et réparateur", "description": "Pas seulement dormir. Se réveiller en se sentant vraiment reposé" },
+      { "title": "Se réveiller avec une vraie énergie", "description": "Fini la sensation de fatigue même après 8 heures de sommeil" },
+      { "title": "Éliminer l'anxiété avant de dormir", "description": "Cette pensée nerveuse de 'et si je n'arrive pas à dormir ?' disparaît" },
+      { "title": "Améliorer l'humeur, la concentration et la santé", "description": "Bien dormir change tout : votre humeur, votre productivité, même votre apparence" }
+    ],
+    "callout": {
+      "title": "Imaginez vous réveiller demain en pensant :",
+      "highlight": "\"Waouh, j'ai bien dormi pour la première fois depuis des mois\""
+    }
+  },
+  "product": {
+    "title": "Ce qui est inclus dans la Méthode Sommeil en Pilote Automatique™",
+    "subtitle": "Tout ce dont vous avez besoin pour reprogrammer votre sommeil",
+    "modules": [
+      { "icon": "headphones", "title": "Audios Neuro-sommeil", "description": "Des sons spécifiques qui ralentissent les ondes cérébrales et induisent le sommeil naturellement" },
+      { "icon": "calendar", "title": "Protocole 7 Jours", "description": "Un pas-à-pas quotidien qui reprogramme votre cerveau. Chaque jour a une mission simple" },
+      { "icon": "brain", "title": "Technique 'Couper la Pensée'", "description": "L'astuce à utiliser quand les pensées anxieuses commencent à apparaître" },
+      { "icon": "map", "title": "Carte de Routine Anti-anxiété", "description": "De petits changements qui font comprendre à votre cerveau qu'il est temps de ralentir" }
+    ],
+    "callout": {
+      "title": "Tout numérique. Accès immédiat.",
+      "subtitle": "Commencez aujourd'hui depuis votre téléphone ou votre ordinateur"
+    }
+  },
+  "bonuses": {
+    "title": "Et vous obtenez aussi ces bonus :",
+    "subtitle": "Sans coût supplémentaire. Juste pour sécuriser aujourd'hui.",
+    "items": [
+      { "icon": "headphones", "title": "Audio 'Rendormez-vous en 2 Minutes'", "description": "Réveillé au milieu de la nuit ? Utilisez cet audio d'urgence et rendormez-vous rapidement", "value": "9 €" },
+      { "icon": "users", "title": "Communauté Exclusive (30 jours)", "description": "Groupe Telegram avec d'autres personnes suivant la méthode. Partage d'expériences, soutien et motivation", "value": "12 €" }
+    ],
+    "valueLabel": "Valeur :",
+    "itemPrefix": "Bonus #{{index}} :",
+    "totalPrefix": "Total des bonus :",
+    "totalValue": "USD 114"
+  },
+  "testimonials": {
+    "title": "Ceux qui dorment déjà mieux :",
+    "subtitle": "Des personnes réelles. Des résultats réels.",
+    "items": [
+      { "name": "Marina S.", "age": "23 ans", "text": "J'ai pleuré la première fois que j'ai réussi à m'endormir rapidement. Ça peut sembler exagéré, mais c'étaient des ANNÉES de souffrance. Maintenant je m'allonge et je dors. Ma vie a changé.", "days": "5 jours" },
+      { "name": "Lucas P.", "age": "21 ans", "text": "Je pensais que ce serait un autre de ces cours ennuyeux. Mais non. C'est simple, direct, et ÇA MARCHE. Je dors mieux que quand j'avais 10 ans.", "days": "7 jours" },
+      { "name": "Julia M.", "age": "17 ans", "text": "Ma mère dit que je suis une autre personne. J'avais de l'anxiété tous les soirs avant de dormir. Maintenant je me détends et je m'endors. Incroyable.", "days": "4 jours" },
+      { "name": "Beatriz L.", "age": "26 ans", "text": "J'avais essayé la méditation, des remèdes naturels, tout. Rien ne fonctionnait. Cette méthode est différente car elle s'attaque à la CAUSE. Mon cerveau a vraiment appris à s'éteindre.", "days": "6 jours" }
+    ],
+    "daysPrefix": "Résultat en",
+    "disclaimer": "*Les résultats peuvent varier d'une personne à l'autre"
+  },
+  "guarantee": {
+    "title": "Garantie Inconditionnelle de 7 Jours",
+    "headline": "Dormez mieux en 7 nuits ou ne payez rien",
+    "lines": [
+      "Vous avez 7 jours complets pour tester la méthode.",
+      "Si pour une raison quelconque vous ne dormez pas mieux...",
+      "Envoyez simplement un e-mail et vous récupérez 100% de votre argent.",
+      "Sans questions. Sans bureaucratie. Sans prise de tête."
+    ],
+    "bottomLine": "Le risque est entièrement pour nous. Vous n'avez que à y gagner.",
+    "footer": "Pourquoi offrons-nous cela ? Parce que nous savons que ça marche."
+  },
+  "faq": {
+    "title": "Questions Fréquemment Posées",
+    "subtitle": "Éclaircissez vos dernières questions",
+    "items": [
+      { "question": "Ça marche vraiment ? Ce n'est pas juste un placebo ?", "answer": "La méthode est basée sur les neurosciences et la reprogrammation comportementale. Ce n'est pas un placebo — c'est apprendre à votre cerveau à créer un nouveau schéma de sommeil. Des milliers ont testé et ça a fonctionné." },
+      { "question": "Combien de temps pour voir des résultats ?", "answer": "La plupart ressentent une différence dès les 3–5 premières nuits. En 7 jours, le nouveau schéma se met déjà en place. Mais chacun est unique." },
+      { "question": "Et si j'ai une forte anxiété ?", "answer": "La méthode est faite précisément pour ceux qui ont de l'anxiété. La technique 'Couper la Pensée' est spécifique pour contrôler les pensées accélérées." },
+      { "question": "Dois-je changer radicalement ma routine ?", "answer": "Non. Des ajustements simples et pratiques qui s'intègrent à votre vie. Pas besoin de devenir vegan ou de se lever à 5h." },
+      { "question": "Est-ce sûr ? Je ne vais pas devenir dépendant de quelque chose ?", "answer": "100% sûr et naturel. Zéro médicament, zéro dépendance. Vous réapprenez simplement à votre cerveau à faire quelque chose qu'il savait déjà : dormir." },
+      { "question": "Comment fonctionne la garantie ?", "answer": "Vous avez 7 jours pour tester. Si vous ne dormez pas mieux, demandez simplement un remboursement par e-mail. Aussi simple que ça." },
+      { "question": "Combien de temps ai-je accès au contenu ?", "answer": "Accès à vie. Vous pouvez revenir et revoir quand vous le souhaitez." },
+      { "question": "Ça marche pour ceux qui travaillent de nuit ou ont une routine irrégulière ?", "answer": "Oui ! La méthode s'adapte à votre routine. L'important est de créer le schéma 'arrêt' du cerveau, quel que soit l'horaire." }
+    ]
+  },
+  "ctaSection": {
+    "title": "Votre Décision Maintenant :",
+    "stay": {
+      "title": "Continuer Comme Maintenant",
+      "items": [
+        "Nuits blanches",
+        "Fatigue constante",
+        "Anxiété chaque nuit",
+        "Nuire à votre santé",
+        "Perdre votre qualité de vie"
+      ]
+    },
+    "start": {
+      "title": "Commencer Aujourd'hui",
+      "items": [
+        "Dormir plus vite et plus profondément",
+        "Se réveiller avec énergie",
+        "Éliminer l'anxiété",
+        "Améliorer votre santé",
+        "Transformer votre vie"
+      ]
+    },
+    "pricing": {
+      "de": "De",
+      "original": "$7.10 USD",
+      "todayOnly": "Aujourd'hui seulement :",
+      "current": "$4.97 USD",
+      "singlePayment": "Paiement unique",
+      "urgency": "Seulement 15 places à ce prix",
+      "priceBackSoon": "Le prix revient bientôt à 7,10 $"
+    },
+    "closing": "Cela pourrait être la dernière nuit que vous passez éveillé sans raison."
+  },
+  "footer": {
+    "copyright": "© 2025 Méthode Sommeil en Pilote Automatique™ - Tous droits réservés",
+    "disclaimer": "Ce produit ne remplace pas les conseils médicaux professionnels"
+  },
+  "notFound": {
+    "message": "Oups ! Page non trouvée",
+    "link": "Retour à l'accueil"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "hero": {
+    "title": "Duerme Como un Bebé en 7 Noches",
+    "subtitle": "Sin medicamentos. Sin audios aburridos. Sin cambiar toda tu rutina.",
+    "description": {
+      "part1": "Un método simple que enseña a tu cerebro a",
+      "highlight": "desconectarse automáticamente",
+      "part2": "y entrar en estado de sueño profundo — incluso si sufres de ansiedad y usas el celular antes de dormir."
+    }
+  },
+  "painPoints": {
+    "title": "¿Te identificas con esto?",
+    "subtitle": "Si dijiste \"sí\" a alguna de estas situaciones... estás en el lugar correcto.",
+    "pains": [
+      "Te das vueltas en la cama, mirando al techo… y nada pasa",
+      "Tu mente no para. Los pensamientos vienen uno tras otro",
+      "Agarras el celular \"solo para ver\" y te despiertas aún más",
+      "Duermes tarde, despiertas cansado, pasas el día en piloto automático",
+      "Ya intentaste de todo: tés, apps, meditación guiada... pero nada funciona",
+      "Sabes que estás perjudicando tu salud, pero no sabes qué hacer"
+    ],
+    "conclusion": "¿Y sabes qué es lo peor?",
+    "problem": "Crees que el problema eres tú."
+  },
+  "cta": {
+    "button": "Comenzar Ahora",
+    "guarantee": "Acceso inmediato después del pago",
+    "secure": "100% seguro y protegido",
+    "warrantyBadge": "Garantía de 7 días"
+  },
+  "problemExplanation": {
+    "title": "No es tu culpa.",
+    "p1": "El problema es que tu cerebro olvidó cómo dormir.",
+    "p2": "Pasó tanto tiempo conectado, ansioso, estimulado... que ahora simplemente no sabe apagarse por sí mismo.",
+    "p3": "Es como si el botón de 'dormir' se hubiera atascado.",
+    "highlight1": "Y cuanto más intentas forzarlo... peor se pone.",
+    "p4": "Porque estás luchando contra tu propio cerebro.",
+    "p5": "Pero, ¿y si en lugar de luchar contra él...",
+    "highlight2": "Simplemente lo reprogramaras para apagarse en piloto automático?"
+  },
+  "bigIdea": {
+    "title": "Presentamos: Método Dormir en Piloto Automático™",
+    "subtitle": "El único sistema que reprograma tu cerebro para dormir naturalmente",
+    "features": [
+      { "title": "Reprograma", "description": "Tu cerebro aprende un nuevo patrón: cuando es hora de dormir, simplemente se apaga" },
+      { "title": "Automático", "description": "Sin esfuerzo. Sin lucha. Solo te acuestas... y te duermes" },
+      { "title": "Natural", "description": "Sin medicamentos, sin dependencia, sin efectos secundarios" }
+    ],
+    "analogy": {
+      "title": "Es como enseñar a tu cerebro a andar en bicicleta.",
+      "subtitle": "Al principio necesitas apoyo. Después... sucede solo."
+    }
+  },
+  "benefits": {
+    "title": "Lo que vas a lograr:",
+    "subtitle": "Resultados reales en hasta 7 noches",
+    "items": [
+      { "title": "Dormir rápido", "description": "En lugar de estar despierto 1–2 horas... te duermes en minutos" },
+      { "title": "Sueño profundo y reparador", "description": "No es solo dormir. Es despertar sintiendo que realmente descansaste" },
+      { "title": "Despertar con energía real", "description": "Sin esa sensación de cansancio incluso después de 8 horas de sueño" },
+      { "title": "Eliminar la ansiedad antes de dormir", "description": "Ese nerviosismo de '¿y si no puedo dormir?' desaparece" },
+      { "title": "Mejorar el ánimo, el enfoque y la salud", "description": "Dormir bien lo cambia todo: tu ánimo, tu productividad, incluso tu apariencia" }
+    ],
+    "callout": {
+      "title": "Imagina despertar mañana y pensar:",
+      "highlight": "\"Caramba, dormí bien por primera vez en meses\""
+    }
+  },
+  "product": {
+    "title": "Qué incluye el Método Dormir en Piloto Automático™",
+    "subtitle": "Todo lo que necesitas para reprogramar tu sueño",
+    "modules": [
+      { "icon": "headphones", "title": "Audios Neurosueño", "description": "Sonidos específicos que desaceleran las ondas cerebrales e inducen el sueño naturalmente" },
+      { "icon": "calendar", "title": "Protocolo de 7 Días", "description": "Un paso a paso diario que reprograma tu cerebro. Cada día tiene una misión simple" },
+      { "icon": "brain", "title": "Técnica 'Corta el Pensamiento'", "description": "El truco que usas cuando empiezan a aparecer pensamientos ansiosos" },
+      { "icon": "map", "title": "Mapa de Rutina Antiansiedad", "description": "Pequeños cambios que hacen que tu cerebro entienda que es hora de desacelerar" }
+    ],
+    "callout": {
+      "title": "Todo digital. Acceso inmediato.",
+      "subtitle": "Empiezas hoy mismo, desde tu celular o computadora"
+    }
+  },
+  "bonuses": {
+    "title": "Y además te llevas estos bonos:",
+    "subtitle": "Sin costo adicional. Solo por asegurar hoy.",
+    "items": [
+      { "icon": "headphones", "title": "Audio 'Vuelve a Dormir en 2 Minutos'", "description": "¿Te despertaste a medianoche? Usa este audio de emergencia y vuelve a dormir rápido", "value": "$9" },
+      { "icon": "users", "title": "Comunidad Exclusiva (30 días)", "description": "Grupo en Telegram con otros haciendo el método. Intercambio de experiencias, apoyo y motivación", "value": "$12" }
+    ],
+    "valueLabel": "Valor:",
+    "itemPrefix": "Bono #{{index}}:",
+    "totalPrefix": "Total en bonos:",
+    "totalValue": "USD 114"
+  },
+  "testimonials": {
+    "title": "Quienes ya están durmiendo mejor:",
+    "subtitle": "Personas reales. Resultados reales.",
+    "items": [
+      { "name": "Marina S.", "age": "23 años", "text": "Lloré la primera vez que logré dormir rápido. Parece exagerado, pero fueron AÑOS sufriendo. Ahora simplemente me acuesto y duermo. Mi vida cambió.", "days": "5 días" },
+      { "name": "Lucas P.", "age": "21 años", "text": "Pensé que sería otro curso aburrido. Pero no. Es simple, directo y FUNCIONA. Duermo mejor que cuando tenía 10 años.", "days": "7 días" },
+      { "name": "Julia M.", "age": "17 años", "text": "Mi mamá dice que soy otra persona. Tenía ansiedad todas las noches antes de dormir. Ahora simplemente me relajo y me duermo. Increíble.", "days": "4 días" },
+      { "name": "Beatriz L.", "age": "26 años", "text": "Ya había intentado meditación, remedios naturales, todo. Nada funcionaba. Este método es diferente porque ataca la CAUSA. Mi cerebro realmente aprendió a apagarse.", "days": "6 días" }
+    ],
+    "daysPrefix": "Resultado en",
+    "disclaimer": "*Los resultados pueden variar de persona a persona"
+  },
+  "guarantee": {
+    "title": "Garantía Incondicional de 7 Días",
+    "headline": "Duerme mejor en 7 noches o no pagas nada",
+    "lines": [
+      "Tienes 7 días completos para probar el método.",
+      "Si por cualquier motivo no duermes mejor...",
+      "Solo envía un correo y recibes el 100% de tu dinero de vuelta.",
+      "Sin preguntas. Sin burocracia. Sin complicaciones."
+    ],
+    "bottomLine": "El riesgo es todo nuestro. Tú solo tienes que ganar.",
+    "footer": "¿Por qué ofrecemos esto? Porque sabemos que funciona."
+  },
+  "faq": {
+    "title": "Preguntas Frecuentes",
+    "subtitle": "Aclara tus últimas dudas",
+    "items": [
+      { "question": "¿Esto realmente funciona? ¿No es solo placebo?", "answer": "El método se basa en neurociencia y reprogramación conductual. No es placebo: es enseñar a tu cerebro a crear un nuevo patrón de sueño. Miles ya lo probaron y funcionó." },
+      { "question": "¿Cuánto tiempo tarda en verse resultados?", "answer": "La mayoría siente diferencia en las primeras 3–5 noches. En 7 días, el nuevo patrón ya se está creando. Pero cada persona es única." },
+      { "question": "¿Y si tengo ansiedad muy fuerte?", "answer": "El método fue hecho justamente para quienes tienen ansiedad. La técnica 'Corta el Pensamiento' es específica para controlar pensamientos acelerados." },
+      { "question": "¿Necesito cambios radicales en la rutina?", "answer": "No. Son ajustes simples y prácticos que se adaptan a tu vida. Nada de volverte vegano o levantarte a las 5am." },
+      { "question": "¿Es seguro? ¿No me hará dependiente de algo?", "answer": "100% seguro y natural. Cero medicamentos, cero dependencia. Solo estás reenseñando a tu cerebro a hacer algo que ya sabía: dormir." },
+      { "question": "¿Cómo funciona la garantía?", "answer": "Tienes 7 días para probar. Si no duermes mejor, solo pide reembolso por correo. Así de simple." },
+      { "question": "¿Cuánto tiempo tengo acceso al contenido?", "answer": "Acceso de por vida. Puedes regresar y revisar cuando quieras." },
+      { "question": "¿Funciona para quienes trabajan de noche o tienen rutina irregular?", "answer": "¡Sí! El método se adapta a tu rutina. Lo importante es crear el patrón de 'apagado' del cerebro, sin importar la hora." }
+    ]
+  },
+  "ctaSection": {
+    "title": "Tu Decisión Ahora:",
+    "stay": {
+      "title": "Continuar Como Estás",
+      "items": [
+        "Noches en vela",
+        "Cansancio constante",
+        "Ansiedad cada noche",
+        "Perjudicando tu salud",
+        "Perdiendo tu calidad de vida"
+      ]
+    },
+    "start": {
+      "title": "Empezar Hoy",
+      "items": [
+        "Dormir más rápido y profundo",
+        "Despertar con energía",
+        "Eliminar la ansiedad",
+        "Mejorar tu salud",
+        "Transformar tu vida"
+      ]
+    },
+    "pricing": {
+      "de": "De",
+      "original": "$7.10 USD",
+      "todayOnly": "Solo por hoy:",
+      "current": "$4.97 USD",
+      "singlePayment": "Pago único",
+      "urgency": "Solo 15 plazas a este precio",
+      "priceBackSoon": "El precio vuelve a $7.10 pronto"
+    },
+    "closing": "Esta puede ser la última noche que pasas despierto sin motivo."
+  },
+  "footer": {
+    "copyright": "© 2025 Método Dormir en Piloto Automático™ - Todos los derechos reservados",
+    "disclaimer": "Este producto no reemplaza la orientación médica profesional"
+  },
+  "notFound": {
+    "message": "¡Ups! Página no encontrada",
+    "link": "Volver al inicio"
+  }
+}
